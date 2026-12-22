@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this research software if you use it."
+title: Research Foundry Public
+type: software
+authors:
+  - family-names: Park
+    given-names: Jiwon
+version: 0.1.0
+date-released: 2026-12-22
+url: https://github.com/cosmosapjw-quantum/research_foundry_public
+license: MIT
